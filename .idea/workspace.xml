@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3f2df7de-9d41-45ff-ac4d-8873a892e1c3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Patterns.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/diamondoutsidespaces.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/diamondstars.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fullPyramid.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/invertedhalftrianglewithnumbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/invertedrighthalftraingle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/invertedrighthalftrianglealphabets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyramid.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyramidalphabets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rectangle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalfpyramidzeroones.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftriangleEstart.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftrianglealphabets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftrianglealphabetsrows.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftrianglenumbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftrianglerowssame.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftrianglewithincreasenumbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/righthalftrinaglesidebyside.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rightinvertedpyramid.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="35IUBqi65ZnW06ygqnHo0AcOJMZ" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Rectanglestars.executor": "Run",
+    "Python.diamondoutsidespaces.executor": "Run",
+    "Python.diamondstars.executor": "Run",
+    "Python.fullPyramid.executor": "Run",
+    "Python.invertedhalftrianglewithnumbers.executor": "Run",
+    "Python.invertedrighthalftraingle.executor": "Run",
+    "Python.invertedrighthalftrianglealphabets.executor": "Run",
+    "Python.invertpyramid.executor": "Run",
+    "Python.pyramid.executor": "Run",
+    "Python.pyramidalphabets.executor": "Run",
+    "Python.rectangle.executor": "Run",
+    "Python.righrhalftriangle.executor": "Run",
+    "Python.righthalfpyramidzeroones.executor": "Run",
+    "Python.righthalftriangleEstart.executor": "Run",
+    "Python.righthalftrianglealphabets.executor": "Run",
+    "Python.righthalftrianglealphabetsrows.executor": "Run",
+    "Python.righthalftrianglenumbers.executor": "Run",
+    "Python.righthalftrianglerowssame.executor": "Run",
+    "Python.righthalftrianglewithincreasenumbers.executor": "Run",
+    "Python.righthalftrinaglesidebyside.executor": "Run",
+    "Python.rightinvertedpyramid.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-50da183f06c8-d3b881c8e49f-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-233.13135.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3f2df7de-9d41-45ff-ac4d-8873a892e1c3" name="Changes" comment="" />
+      <created>1762796946561</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762796946561</updated>
+    </task>
+    <servers />
+  </component>
+</project>
